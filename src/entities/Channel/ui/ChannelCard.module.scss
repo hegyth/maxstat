@@ -1,0 +1,31 @@
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--mantine-shadow-md);
+  }
+}
+
+.avatar {
+  flex-shrink: 0;
+}
+
+.name {
+  word-break: break-word;
+}
+
+.description {
+  line-height: 1.5;
+}
+
+.stats {
+  padding-top: var(--mantine-spacing-sm);
+  border-top: 1px solid var(--mantine-color-gray-2);
+}
+
+.actions {
+  margin-top: auto;
+}
+
